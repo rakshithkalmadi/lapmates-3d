@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/track_data.gd" id="1"]
+
+[sub_resource type="Curve2D" id="Curve2D_notch"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1300, 750, 0, 0, 0, 0, 1450, 600, 0, 0, 0, 0, 1450, 300, 0, 0, 0, 0, 1300, 150, 0, 0, 0, 0, 850, 150, 0, 0, 0, 0, 650, 350, 0, 0, 0, 0, 300, 350, 0, 0, 0, 0, 150, 500, 0, 0, 0, 0, 150, 600, 0, 0, 0, 0, 300, 750)
+}
+point_count = 10
+
+[node name="Notch" type="Path2D"]
+curve = SubResource("Curve2D_notch")
+script = ExtResource("1")
+title = "Notch"
+checkpoints = Array[Rect2]([Rect2(800, 660, 100, 240), Rect2(1360, 405, 240.1, 90), Rect2(1030, 0, 90, 240), Rect2(0, 505, 240, 90)])

@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/track_data.gd" id="1"]
+
+[sub_resource type="Curve2D" id="Curve2D_valley"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1300, 750, 0, 0, 0, 0, 1450, 600, 0, 0, 0, 0, 1450, 300, 0, 0, 0, 0, 1300, 150, 0, 0, 0, 0, 1100, 150, 0, 0, 0, 0, 900, 350, 0, 0, 0, 0, 700, 350, 0, 0, 0, 0, 500, 150, 0, 0, 0, 0, 300, 150, 0, 0, 0, 0, 150, 300, 0, 0, 0, 0, 150, 600, 0, 0, 0, 0, 300, 750)
+}
+point_count = 12
+
+[node name="Valley" type="Path2D"]
+curve = SubResource("Curve2D_valley")
+script = ExtResource("1")
+title = "Valley"
+checkpoints = Array[Rect2]([Rect2(800, 660, 100, 240), Rect2(1360, 405, 240.1, 90), Rect2(755, 250, 90, 200), Rect2(0, 405, 240, 90)])

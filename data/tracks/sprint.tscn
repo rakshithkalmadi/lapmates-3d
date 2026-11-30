@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/track_data.gd" id="1"]
+
+[sub_resource type="Curve2D" id="Curve2D_sprint"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1300, 750, 0, 0, 0, 0, 1450, 600, 0, 0, 0, 0, 1450, 500, 0, 0, 0, 0, 1300, 350, 0, 0, 0, 0, 300, 350, 0, 0, 0, 0, 150, 500, 0, 0, 0, 0, 150, 600, 0, 0, 0, 0, 300, 750)
+}
+point_count = 8
+
+[node name="Sprint" type="Path2D"]
+curve = SubResource("Curve2D_sprint")
+script = ExtResource("1")
+title = "Sprint"
+checkpoints = Array[Rect2]([Rect2(800, 660, 100, 240), Rect2(1360, 505, 240.1, 90), Rect2(755, 250, 90, 200), Rect2(0, 505, 240, 90)])

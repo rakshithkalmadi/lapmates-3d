@@ -1,0 +1,12 @@
+# Godot's caches and build output
+.godot/
+android/
+build/
+
+# Signing keys and service accounts: never commit them
+*.jks
+*.keystore
+key.properties
+play-key.json
+
+__pycache__/
